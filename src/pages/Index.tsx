@@ -1,7 +1,7 @@
 const Index = () => {
   return (
     <iframe
-      src="/lillian.html"
+      src="/lillian_bilingual.html"
       title="Lillian Li · Portfolio"
       className="block h-screen w-screen border-0"
     />
